@@ -16,19 +16,39 @@ I'm a Full Stack Developer with hands-on experience building modern, scalable, a
 
 ---
 
-### 🛠️ Tech Stack
 
-**Frontend:** React.js, Next.js, JavaScript, TypeScript, HTML5, CSS3
+## 🛠️ Tech Stack
 
-**Backend:** Node.js, Express.js, REST APIs
+### 🎨 Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css" />
+</p>
+React.js • Next.js • JavaScript • TypeScript • HTML5 • CSS3
 
-**Databases:** MongoDB, Mongoose, PostgreSQL, SQL
+### ⚙️ Backend
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+Node.js • Express.js • REST APIs
 
-**Cloud & DevOps:** AWS, Docker, Git, GitHub, CI/CD
+### 🗄️ Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres" />
+</p>
+MongoDB • Mongoose • PostgreSQL • SQL
 
-**AI Engineering:** LLMs, RAG, Generative AI, AI Integrations
+### ☁️ Cloud & DevOps
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,git,github" />
+</p>
+AWS • Docker • Git • GitHub • CI/CD
 
-**Automation:** Puppeteer, Browser Automation
+### 🤖 AI Engineering
+LLMs • RAG • Generative AI • AI Integrations
+
+### 🔧 Automation
+Puppeteer • Browser Automation
+
 
 ---
 
